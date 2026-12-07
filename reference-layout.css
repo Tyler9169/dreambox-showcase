@@ -1,0 +1,169 @@
+/* Reference: the supplied white runway film. Measured desktop anchors,
+   with a separate portrait composition rather than shrinking the desktop. */
+:root{--ink:#080808;--muted:#595959;--line:#dedede;--serif:"Bodoni Moda","Noto Serif SC",serif;--editorial:"Noto Serif SC",serif;--sans:Arial,"PingFang SC","Microsoft Yahei",sans-serif;--edge:clamp(20px,2.08vw,40px)}
+body{color:var(--ink);font-family:var(--sans);background:#fff}
+.masthead{height:64px;padding:0 var(--edge);grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:24px;align-items:start;background:transparent}
+.masthead nav{gap:20px;padding-top:20px;min-width:0}
+.masthead nav:last-child{gap:20px}
+.nav-link,.collection-link{font-size:10px;line-height:16px;color:#171717;padding:4px 0;font-weight:400}
+.nav-link.active:after{bottom:0;background:#171717}
+.wordmark{display:flex;align-items:baseline;gap:10px;font-family:"Bodoni Moda",serif;font-size:34px;font-weight:700;letter-spacing:-1.1px;line-height:1;padding:10px 0 0;white-space:nowrap}
+.wordmark span{display:inline;font:400 8px/1 var(--sans);letter-spacing:2px;margin:0}
+.collection-link span{width:16px;height:16px;margin-left:5px;font-size:8px;background:#101010;color:#fff;border:0;vertical-align:middle}
+.runway{height:calc(100svh - 64px);min-height:480px;position:relative;overflow:hidden}
+.intro{top:20px;left:var(--edge);width:232px;max-width:232px;z-index:8}
+.intro .eyebrow{font-size:10px;line-height:14px;letter-spacing:1.4px;color:#252525;margin:0 0 10px;text-transform:uppercase}
+.intro h1{font-family:var(--editorial);font-size:32px;font-weight:600;letter-spacing:0;line-height:1.25;margin:0 0 12px}
+.intro-copy{font-size:11px;line-height:1.6;color:#373737;margin:0 0 10px;max-width:232px}
+.intro .text-link{font-size:10px;line-height:16px;padding:2px 0;border-color:#a6a6a6;color:#272727}
+.intro .play-small{font-size:12px;margin-left:7px}
+.stage{inset:40px 0 62px;overflow:hidden}
+.model{height:min(100%,78svh);bottom:0;left:0;transform-origin:50% 100%}
+.model .shoe-hotspot{width:28px;height:28px;font:400 19px/1 var(--sans);box-shadow:0 0 0 4px #ffffff50;border-color:#333}
+.model .shoe-hotspot:after{display:none}
+.look-caption{left:var(--edge);bottom:76px;width:225px;z-index:8}
+.look-index{display:block;margin:0 0 7px;line-height:1}
+.look-index>span:first-child{font:600 25px/1.1 "Bodoni Moda",serif}
+.look-index .caption-divider,.look-index .eyebrow{display:none}
+.look-caption h2{font:500 15px/1.35 var(--sans);margin:0 0 5px;letter-spacing:0;color:#101010}
+.look-caption p{font:400 10px/1.5 var(--sans);margin:0 0 12px;color:#444}
+.look-caption .pill{height:28px;padding:0 16px;font:400 10px/1 var(--sans);gap:10px;border-radius:20px;background:#050505;color:#fff;border:0}
+.look-caption .pill .plus{font-size:13px;line-height:1}
+.runway-bottom{left:var(--edge);right:var(--edge);bottom:16px;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:24px;height:28px}
+.runway-bottom>.eyebrow{display:block;width:auto;font:400 9px/1 var(--sans);letter-spacing:1px;color:#666;margin:0}
+.runway-bottom .t-tabs{justify-self:center;padding:2px;gap:0;background:#f0f0f0;height:28px}
+.runway-bottom .t-tab{height:24px;font-size:9px;padding:0 18px;color:#3f3f3f}
+.runway-bottom .t-tab[aria-pressed=true]{color:#fff}
+.runway-bottom .t-tabs-pill{top:2px;height:24px;background:#080808}
+.runway-bottom .transport{justify-self:end;gap:5px}
+.runway-bottom .circle{width:28px;min-width:28px;height:28px;border-color:#dedede;font-size:16px}
+.runway-bottom .circle svg{width:14px;height:14px}
+.stage-instruction{display:none}
+/* The additional pages use the same black/grey hierarchy as the runway. */
+.editorial{padding-top:48px}
+.section-heading h1{font-family:var(--editorial);font-size:42px;font-weight:600;line-height:1.35;letter-spacing:0}
+.section-heading>p,.detail-deck{color:#444}
+.look-card h2{font-family:var(--sans);font-size:17px;line-height:1.4;font-weight:500}
+.look-card p{color:#555;font-size:12px;line-height:1.65}
+.look-card .card-meta>span{font:600 22px/1.2 "Bodoni Moda",serif;color:#555}
+.detail-brand{font:700 26px/1 "Bodoni Moda",serif;letter-spacing:-.6px}
+.detail-content h1{font-family:var(--editorial);font-size:36px;font-weight:600;line-height:1.4;letter-spacing:0}
+.detail-section h2{font-family:var(--editorial);font-size:23px;font-weight:600;line-height:1.5}
+.detail-section p,.brand-hero p:not(.eyebrow),.brand-sections p:not(.eyebrow),.proposal-lead p:not(.eyebrow),.proposal-steps p,.proposal-backups p,.week-plan span{color:#444;line-height:1.85}
+.brand-hero h2,.brand-sections h2,.proposal-lead h2,.proposal-steps h3,.proposal-backups h3,.week-plan h2{font-family:var(--editorial);font-weight:600;letter-spacing:0}
+.detail-top{height:64px}
+.detail-layout{min-height:calc(100svh - 64px)}
+.detail-content{padding-top:40px}
+.detail-note{color:#666}
+@media(min-width:1600px){.masthead{height:72px}.wordmark{font-size:40px}.runway{height:calc(100svh - 72px)}.intro{top:24px;width:280px;max-width:280px}.intro h1{font-size:38px}.intro-copy{font-size:12px;max-width:280px}.look-caption{bottom:84px}.look-caption h2{font-size:17px}.look-caption p{font-size:11px}}
+@media(max-width:1100px) and (min-width:761px){.masthead{height:60px;gap:16px}.masthead nav,.masthead nav:last-child{gap:14px;padding-top:18px}.wordmark{font-size:29px;padding-top:10px;gap:6px}.wordmark span{font-size:7px;letter-spacing:1px}.runway{height:calc(100svh - 60px)}.intro{top:20px;width:194px;max-width:194px}.intro h1{font-size:28px}.intro-copy{font-size:10px}.look-caption{width:190px}.look-caption h2{font-size:14px}.look-caption p{font-size:10px}}
+/* Tall tablets get a bounded model height, preserving the text lane. */
+@media(min-width:761px) and (max-aspect-ratio:1/1){.model{height:min(100%,72vw)}.stage{inset:160px 0 90px}.look-caption{bottom:100px}.intro{top:28px}.intro h1{font-size:30px}}
+/* Portrait: intro above the runway, caption below it. The three zones cannot overlap. */
+@media(max-width:760px){
+ :root{--edge:20px}
+ .masthead{height:92px;padding:10px var(--edge) 0;grid-template-columns:1fr 1fr;grid-template-rows:40px 32px;gap:0}
+ .wordmark{grid-row:1;grid-column:1/3;justify-self:center;font-size:27px;line-height:32px;padding:0;gap:7px;letter-spacing:-.8px}
+ .wordmark span{font-size:7px;letter-spacing:1px}
+ .masthead nav{grid-row:2;gap:18px;padding:5px 0 0;align-self:start}
+ .masthead nav:last-child{gap:12px;padding:5px 0 0}
+ .nav-link,.collection-link,.masthead nav:last-child .nav-link{font-size:10px;line-height:16px;padding:4px 0}
+ .collection-link span{font-size:8px;width:14px;height:14px;margin-left:3px}
+ .runway{height:calc(100svh - 92px);min-height:540px;display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:146px minmax(200px,1fr) 116px 48px;padding:0 var(--edge)}
+ .intro{position:relative;grid-row:1;top:auto;left:auto;width:auto;max-width:none;align-self:start;padding-top:10px}
+ .intro .eyebrow{font-size:8px;line-height:12px;letter-spacing:1px;margin-bottom:6px}
+ .intro h1{font-size:25px;line-height:1.22;letter-spacing:0;margin-bottom:7px}
+ .intro-copy{font-size:10px;line-height:1.5;max-width:none;margin:0}
+ .intro-copy br{display:none}
+ .intro .text-link{position:absolute;right:0;top:12px;font-size:9px;line-height:14px;max-width:100px;padding:0 0 3px}
+ .intro .play-small{font-size:10px;margin-left:4px}
+ .stage{position:relative;grid-row:2;inset:auto;margin:0 calc(-1*var(--edge));overflow:hidden;min-width:0;min-height:0}
+ .model{height:100%;max-height:none;bottom:0}
+ .model .shoe-hotspot{width:26px;height:26px;font-size:18px;box-shadow:0 0 0 3px #ffffff60}
+ .look-caption{position:relative;grid-row:3;left:auto;bottom:auto;width:auto;align-self:center;display:grid;grid-template-columns:1fr auto;column-gap:12px;row-gap:0}
+ .look-index{grid-column:1;grid-row:1;margin:0 0 5px}
+ .look-index>span:first-child{font-size:22px;line-height:1.1}
+ .look-caption h2{grid-column:1;grid-row:2;font-size:14px;line-height:1.4;margin:0 0 3px}
+ .look-caption p{grid-column:1;grid-row:3;font-size:10px;line-height:1.5;margin:0}
+ .look-caption .pill{grid-column:2;grid-row:1/4;align-self:center;font-size:10px;height:32px;padding:0 13px;gap:7px}
+ .runway-bottom{position:relative;grid-row:4;left:auto;right:auto;bottom:auto;display:flex;justify-content:space-between;gap:12px;height:auto;align-self:start;padding-top:4px}
+ .runway-bottom>.eyebrow{display:none}
+ .runway-bottom .t-tab{font-size:9px;padding:0 14px}
+ .runway-bottom .circle{width:30px;min-width:30px;height:30px}
+ .runway-bottom .circle svg{width:14px;height:14px}
+ .runway-bottom .transport{gap:5px}
+ .editorial{padding:30px 20px 0}
+ .section-heading h1{font-size:30px;line-height:1.35}
+ .section-heading>p{font-size:13px;line-height:1.7}
+ .look-card h2{font-size:15px}
+ .look-card p{font-size:11px}
+ .look-card .card-meta>span{font-size:19px}
+ .detail-layout{display:block}.detail-top{height:60px;padding:0 18px}
+ .detail-brand{font-size:23px}
+ .detail-content{padding:28px 22px}
+ .detail-content h1{font-size:29px;line-height:1.4;margin-bottom:12px}
+ .detail-section h2{font-size:22px;line-height:1.5}
+ .detail-deck{font-size:14px;line-height:1.75;margin-bottom:20px}
+ .detail-tabs button{font-size:13px}
+ .detail-content .eyebrow{font-size:10px;line-height:1.5}
+ .detail-media{height:43svh;min-height:260px}
+ .detail-media img{max-height:calc(43svh - 73px)}
+ .brand-hero h2,.proposal-lead h2,.week-plan h2{font-size:28px;line-height:1.5}
+ .brand-sections h2,.proposal-steps h3,.proposal-backups h3{font-size:22px;line-height:1.5}
+}
+@media(max-width:360px){:root{--edge:16px}.masthead nav{gap:12px}.masthead nav:last-child{gap:8px}.nav-link,.collection-link,.masthead nav:last-child .nav-link{font-size:9px}.intro-copy{max-width:270px}.look-caption .pill{padding:0 10px}.look-caption p{font-size:9px}}
+@media(min-width:761px) and (max-height:600px){.runway{min-height:420px}.intro{top:10px}.intro h1{font-size:26px}.intro-copy{font-size:10px}.intro .eyebrow{margin-bottom:6px}.look-caption{bottom:64px}.model{height:min(100%,74svh)}}
+.detail-layout{grid-template-columns:1.06fr 1fr;align-items:start}
+.detail-media{height:calc(100svh - 86px);min-height:0;padding:28px 36px 78px;position:sticky;top:86px;background:#f4f4ef;overflow:hidden}
+.detail-media>button{width:100%;height:100%;min-height:0;cursor:zoom-in}
+.detail-media img{display:block;width:100%;height:100%;max-height:100%;object-fit:contain;padding:16px;background:transparent}
+.detail-media[data-mode="outfit"] img{padding:0}
+.detail-media>button>span{bottom:0;right:0;font-size:11px;padding:10px 15px;background:#ffffffd9}
+.image-switch{bottom:22px;left:0;right:0;justify-content:center}
+.detail-content{padding:clamp(32px,5vh,64px) 5vw 32px;align-self:start}
+.detail-section{min-height:210px}
+.collection-item img{object-fit:contain;background:#f4f4ef}
+@media(max-width:760px){
+ .detail-layout{display:block}
+ .detail-media{position:relative;top:auto;height:48svh;min-height:300px;max-height:530px;padding:18px 20px 54px}
+ .detail-media img{height:100%;width:100%;max-height:100%;padding:6px}
+ .image-switch{bottom:12px}
+ .detail-content{padding:28px 24px}
+ .detail-section{min-height:0;padding-bottom:32px}
+}
+/* Constrain image intrinsic size to the available product stage. */
+.detail-media{top:64px;height:calc(100svh - 64px)}
+.detail-media>button{display:block;align-self:stretch;height:auto;flex:1;min-width:0;min-height:0}
+.detail-media img{position:absolute;inset:0;width:100%;height:100%;max-height:100%;max-width:100%;object-fit:contain}
+@media(max-width:760px){.detail-media{top:auto;height:48svh;min-height:300px;max-height:530px}}
+/* Readable navigation and aligned proposal text columns. */
+.masthead{align-items:center}
+.masthead nav,.masthead nav:last-child{padding-top:0;align-items:center;align-self:center}
+.nav-link,.collection-link{font-size:14px;line-height:22px;padding:6px 0}
+.wordmark{font-size:38px;padding:0;align-items:baseline}
+.wordmark span{font-size:11px;letter-spacing:2px}
+.collection-link span{font-size:10px;width:20px;height:20px;margin-left:6px}
+.proposal .section-heading{display:grid;grid-template-columns:1.2fr 1fr;column-gap:7vw;align-items:end}
+.proposal .section-heading>.eyebrow,.proposal .eyebrow{font-size:14px;line-height:1.6;letter-spacing:.06em}
+.proposal .section-heading>p{font-size:17px;line-height:1.9;margin:0 0 4px;justify-self:start}
+.proposal-lead p:not(.eyebrow),.proposal-steps p,.proposal-backups p{font-size:17px;line-height:1.85}
+.proposal-steps span{font-size:14px;line-height:1.6}
+.proposal .week-plan>div{font-size:16px}
+.proposal .page-footer{font-size:13px;line-height:1.7}
+@media(min-width:1600px){.wordmark{font-size:44px}.nav-link,.collection-link{font-size:16px}.wordmark span{font-size:12px}}
+@media(min-width:761px) and (max-width:1100px){.nav-link,.collection-link{font-size:13px}.wordmark{font-size:32px;padding:0}.wordmark span{font-size:10px}.masthead nav,.masthead nav:last-child{padding-top:0}}
+@media(max-width:760px){
+ .masthead{align-items:center}
+ .wordmark{font-size:30px;line-height:36px;padding:0}
+ .wordmark span{font-size:10px}
+ .masthead nav,.masthead nav:last-child{padding:0;gap:12px;align-self:center}
+ .nav-link,.collection-link,.masthead nav:last-child .nav-link{font-size:12px;line-height:20px;padding:5px 0}
+ .collection-link span{font-size:9px;width:17px;height:17px;margin-left:4px}
+ .proposal .section-heading{display:grid;grid-template-columns:1fr;row-gap:24px}
+ .proposal .eyebrow{font-size:13px}
+ .proposal .section-heading>p{font-size:15px;line-height:1.8;margin:0}
+ .proposal-lead p:not(.eyebrow),.proposal-steps p,.proposal-backups p{font-size:16px;line-height:1.85}
+ .proposal .week-plan>div{font-size:15px}
+ .proposal .page-footer{font-size:12px;flex-wrap:wrap;gap:8px}
+}
+@media(max-width:360px){.masthead nav,.masthead nav:last-child{gap:8px}.nav-link,.collection-link,.masthead nav:last-child .nav-link{font-size:11px}}
